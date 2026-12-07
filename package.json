@@ -36,7 +36,7 @@
     "demo": "bash scripts/demo.sh"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@types/node": "22.10.5",
     "concurrently": "9.1.2",
     "prisma": "6.19.3",
